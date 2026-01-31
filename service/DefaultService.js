@@ -7,8 +7,8 @@
  * authorId Long 
  * no response value expected for this operation
  **/
-exports.authorsAuthorIdDELETE = function(authorId) {
-  return new Promise(function(resolve, reject) {
+exports.authorsAuthorIdDELETE = function(_) {
+  return new Promise(function(resolve, __) {
     resolve();
   });
 }
@@ -20,7 +20,7 @@ exports.authorsAuthorIdDELETE = function(authorId) {
  * authorId Long 
  * returns Author
  **/
-exports.authorsAuthorIdGET = function(authorId) {
+exports.authorsAuthorIdGET = function(_) {
   return new Promise(function(resolve, reject) {
     var examples = {};
     examples['application/json'] = {
